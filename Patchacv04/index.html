@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>patcha suthiruk</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;600&family=Poppins:wght@400;600;700&family=Sansita+Swashed:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #111111;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .hero-section {
+            background-image: url('./images/bg01.png');
+            background-position: center;
+            background-size: cover;
+            height: 813px;
+            position: relative;
+            color: #ffffff;
+        }
+
+        .header-nav-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 70px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .logo-container {
+            position: absolute;
+            left: 70px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+        }
+
+        .logo-container img {
+            height: 87px;
+            width: auto;
+        }
+
+        .top-nav {
+            z-index: 5;
+        }
+
+        .top-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        .top-nav a {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        .top-nav a:hover {
+            color: #E9BD8C;
+        }
+
+        .hero-content {
+            position: absolute;
+            bottom: 150px;
+            left: 80px;
+        }
+
+        .hero-content .top-text {
+            font-family: 'Inter', cursive;
+            font-size: 24px;
+            font-weight: 600;
+            color: #E9BD8C;
+            margin-bottom: -15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content .main-heading {
+            font-family: 'Sansita Swashed', cursive;
+            font-weight: 400;
+            font-size: 74px;
+            line-height: 1.1;
+            width: 424px;
+            margin: 0;
+            position: relative;
+            z-index: 0;
+            left: -5px;
+            color: #FFFFFF;
+        }
+
+        .hero-content .sub-heading {
+            /* COFFEE SHOP */
+            font-family: 'Inter', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #E9BD8C;
+            letter-spacing: 5px;
+            margin-top: -10px;
+            text-transform: uppercase;
+        }
+
+        .hero-buttons-container {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            display: inline-block;
+            padding: 18px 30px;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #c86e3b;
+            color: #ffffff;
+            border: 2px solid #c86e3b;
+        }
+
+        .btn-primary:hover {
+            background-color: #a75a2d;
+            border-color: #a75a2d;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+        }
+
+        .btn-secondary:hover {
+            background-color: #ffffff;
+            color: #c86e3b;
+            border-color: #ffffff;
+        }
+
+        /* --- Section Titles --- */
+        .section-title {
+            font-family: 'Sansita Swashed', cursive;
+            font-size: 64px;
+            font-weight: 400;
+            color: #111111;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .products-section .section-title {
+            font-family: 'Sansita Swashed', cursive;
+            font-size: 72px;
+            font-weight: 700;
+            color: #333333;
+            margin-bottom: 60px;
+        }
+
+        .products-section {
+            padding: 100px 0;
+            background-color: #ffffff;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1160px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            width: 100%;
+            height: 411px;
+            background-image: url('./images/Rectangle 69.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            color: #F5F5F5;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-image {
+            position: absolute;
+            top: 20px;
+            width: 80%;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.4));
+        }
+
+        .product-info {
+            width: 100%;
+            padding-top: 250px;
+        }
+
+        .price-line {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #E9BD8C;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .product-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin: 0;
+            line-height: 1.3;
+            color: #FFFFFF;
+        }
+
+        .add-to-cart-btn {
+            background-color: #c86e3b;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #a75a2d;
+        }
+
+        .promo-section {
+            height: 442px;
+            background-image: url('./images/Rectangle\ 45.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .promo-title {
+            font-family: 'Sansita Swashed', cursive;
+            font-size: 3.5rem;
+            font-weight: 400;
+            color: #933C24;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .promo-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: #5D5D5D;
+        }
+
+        .btn-promo {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            color: #ffffff;
+            background-color: #c86e3b;
+            border: 2px solid #c86e3b;
+        }
+
+        .btn-promo:hover {
+            background-color: #a75a2d;
+            border-color: #a75a2d;
+        }
+
+        .explore-section {
+            padding: 100px 0;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .category-nav {
+            margin-bottom: 50px;
+        }
+
+        .category-nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            gap: 40px;
+        }
+
+        .category-nav a {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            color: #888888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .category-nav a:hover,
+        .category-nav a.active {
+            color: #c86e3b;
+        }
+
+        .category-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background-color: #c86e3b;
+            transition: width 0.3s ease;
+        }
+
+        .category-nav a:hover::after,
+        .category-nav a.active::after {
+            width: 100%;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-us-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 454px;
+            background-image: url('./images/Rectangle\ 41.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 100px;
+        }
+
+        .about-us-content {
+            max-width: 600px;
+        }
+
+        .about-us-heading {
+            font-family: 'Sansita Swashed', cursive;
+            font-weight: 600;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .about-us-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .about-us-button {
+            background-color: #A34E37;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 8px;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease;
+        }
+
+        .about-us-button:hover {
+            background-color: #8C432E;
+        }
+
+        .featured-treats {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .treats-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1160px;
+            margin: 50px auto 0;
+        }
+
+        .treat-card {
+            text-align: center;
+            color: black;
+            width: 360px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .treat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .treat-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .treat-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .treat-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .treat-price {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #c86e3b;
+            margin: 0;
+        }
+
+        .site-footer {
+            background-image: url('./images/Rectangle\ 75.png');
+            background-size: cover;
+            background-position: center;
+            background-color: #222222;
+            color: #fff;
+            padding: 50px 70px 0;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+        }
+
+        .footer-logo-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-logo-area img {
+            height: 116.96px;
+            width: 114px;
+            margin-bottom: 5px;
+        }
+
+        .footer-logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #D4B384;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+
+        .social-media {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .follow-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            color: #D4B384;
+            font-weight: 600;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-icons a {
+            color: #fff;
+            font-size: 20px;
+            transition: color 0.3s ease;
+            width: 40px;
+            height: 40px;
+            background-color: #D4B384;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+
+        .social-icons a:hover {
+            background-color: #E9BD8C;
+            color: #111;
+        }
+
+        .footer-divider {
+            border-bottom: 1px solid #777;
+            margin: 40px 0;
+        }
+
+        .footer-main {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+            padding-bottom: 50px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .column-heading {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            color: #D4B384;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .footer-column p {
+            font-family: 'Inter', sans-serif;
+            margin: 0 0 10px;
+            line-height: 1.5;
+            font-size: 18px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            font-family: 'Inter', sans-serif;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #D4B384;
+        }
+
+        .news-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .news-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .news-date {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: #aaa;
+            margin: 0 0 5px 0;
+        }
+
+        .news-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .footer-bottom {
+            font-family: 'Inter', sans-serif;
+            text-align: center;
+            font-size: 14px;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 1200px) {
+
+            .product-grid,
+            .gallery-grid,
+            .treats-container {
+                max-width: 960px;
+            }
+
+            .header-nav-bar {
+                padding: 0 40px;
+                max-width: 100%;
+            }
+
+            .logo-container {
+                left: 40px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-nav-bar {
+                flex-direction: column;
+                height: auto;
+                padding: 20px;
+            }
+
+            .logo-container {
+                position: static;
+                transform: none;
+                margin-bottom: 20px;
+            }
+
+            .top-nav {
+                width: 100%;
+                text-align: center;
+            }
+
+            .top-nav ul {
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .hero-content {
+                left: 20px;
+            }
+
+            .hero-content .top-text {
+                font-size: 50px;
+                margin-bottom: -10px;
+            }
+
+            .hero-content .main-heading {
+                font-size: 60px;
+                width: auto;
+            }
+
+            .hero-content .sub-heading {
+                font-size: 18px;
+            }
+
+            .products-section .section-title {
+                font-size: 60px;
+            }
+
+            .footer-main {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .footer-column {
+                min-width: unset;
+                width: 100%;
+            }
+
+            .footer-top {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .social-media {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                bottom: 100px;
+                left: 50%;
+                transform: translateX(-50%);
+                text-align: center;
+                width: 90%;
+            }
+
+            .hero-content .top-text {
+                font-size: 40px;
+                margin-bottom: -5px;
+            }
+
+            .hero-content .main-heading {
+                font-size: 48px;
+                width: auto;
+                left: 0;
+            }
+
+            .hero-content .sub-heading {
+                font-size: 16px;
+            }
+
+            .hero-buttons-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 80%;
+                max-width: 300px;
+            }
+
+            .products-section .section-title {
+                font-size: 50px;
+            }
+
+            .product-grid,
+            .gallery-grid,
+            .treats-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero-section">
+        <div class="header-nav-bar">
+            <div class="logo-container">
+                <a href="#">
+                    <img src="./images/Modrino__2.png" alt="Bakery Logo">
+                </a>
+            </div>
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-content">
+            <p class="top-text">Deliciously Cafe</p>
+            <h1 class="main-heading">Sweet Treats,
+                Perfect Eats</h1>
+            <div class="hero-buttons-container">
+                <a href="#" class="btn-primary">Shop Now</a>
+                <a href="#" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="products-section">
+        <h2 class="section-title">Top Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img class="product-image" src="./images/g1.png" alt="Whole Grain Bread">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">40 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Whole Grain<br>Bread</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img class="product-image" src="./images/g2.png" alt="Croissant with Berries">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">50 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Croissant with<br>Berries</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img class="product-image" src="./images/g3.png" alt="Classic Baguette">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">60 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Classic<br>Baguette</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img class="product-image" src="./images/g4.png" alt="Pita Bread">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">35 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Pita<br>Bread</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img class="product-image" src="./images/g5.png" alt="Cinnamon Roll">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">45 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Cinnamon<br>Roll</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img class="product-image" src="./images/g6.png" alt="Blueberry Muffin">
+                <div class="product-info">
+                    <div class="price-line">
+                        <span class="product-price">30 Baht</span>
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <div class="product-footer">
+                        <h3 class="product-name">Blueberry<br>Muffin</h3>
+                        <a href="#" class="add-to-cart-btn">Add</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="promo-content">
+            <h2 class="promo-title">20% Off Your<br> First Order</h2>
+            <p class="promo-text">
+                Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. <br> Nesciunt rem
+            </p>
+            <a href="#" class="btn-promo">Learn More</a>
+        </div>
+    </section>
+
+    <section class="explore-section">
+        <h2 class="section-title">Explore More</h2>
+        <nav class="category-nav">
+            <ul>
+                <li><a href="#" class="active">Cakes</a></li>
+                <li><a href="#">Muffins</a></li>
+                <li><a href="#">Croissant</a></li>
+                <li><a href="#">Bread</a></li>
+                <li><a href="#">Tart</a></li>
+                <li><a href="#">Favorite</a></li>
+            </ul>
+        </nav>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="./images/Rectangle 20.png" alt="Cake 1">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/Rectangle 21.png" alt="Cake 2">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/Rectangle 22.png" alt="Cake 3">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/Rectangle 25.png" alt="Cake 4">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/Rectangle 23.png" alt="Cake 5">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/Rectangle 24.png" alt="Cake 6">
+            </div>
+        </div>
+    </section>
+
+    <section class="about-us-container">
+        <div class="about-us-content">
+            <h2 class="about-us-heading">About us</h2>
+            <p class="about-us-text">
+                Lorem ipsum dolor sit amet<br> consectetur adipisicing elit.<br> Nesciunt rem odit labore unde<br> nemo
+                omnis sequi.
+            </p>
+            <a href="#" class="about-us-button">Read More</a>
+        </div>
+    </section>
+
+    <section class="featured-treats">
+        <h2 class="section-title">Featured Treats</h2>
+        <div class="treats-container">
+            <div class="treat-card">
+                <img src="./images/Rectangle 156.png" alt="Puff Pastry" class="treat-image">
+                <div class="treat-details">
+                    <h3 class="treat-name">Puff Pastry</h3>
+                    <p class="treat-price">8 Baht</p>
+                </div>
+            </div>
+            <div class="treat-card">
+                <img src="./images/Rectangle 153.png" alt="Doughnuts" class="treat-image">
+                <div class="treat-details">
+                    <h3 class="treat-name">Doughnuts</h3>
+                    <p class="treat-price">8 Baht</p>
+                </div>
+            </div>
+            <div class="treat-card">
+                <img src="./images/Rectangle 154.png" alt="Brownies" class="treat-image">
+                <div class="treat-details">
+                    <h3 class="treat-name">Brownies</h3>
+                    <p class="treat-price">8 Baht</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-logo-area">
+                <img src="./images/coffee-beans.png" alt="Coffee Logo" class="footer-logo">
+            </div>
+            <div class="social-media">
+                <span class="follow-text">Follow us</span>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-main">
+            <div class="footer-column">
+                <h3 class="column-heading">About Us</h3>
+                <p>(02) 807-4500</p>
+                <p>info@sau.ac.th</p>
+                <p>19/1 Phetkasem Road<br>Nongkham Bangkok<br>10160</p>
+            </div>
+            <div class="footer-column">
+                <h3 class="column-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-column recent-news-column">
+                <h3 class="column-heading">Recent News</h3>
+                <div class="news-item">
+                    <img src="./images/Rectangle 157.png" alt="News 1" class="news-image">
+                    <div class="news-text">
+                        <p class="news-date">June 14, 2025</p>
+                        <p class="news-title">Puff pastry bliss.</p>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <img src="./images/Rectangle 158.png" alt="News 2" class="news-image">
+                    <div class="news-text">
+                        <p class="news-date">June 14, 2025</p>
+                        <p class="news-title">Puff pastry bliss.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Bake House. All rights reserved</p>
+        </div>
+    </footer>
+</body>
+
+</html>
